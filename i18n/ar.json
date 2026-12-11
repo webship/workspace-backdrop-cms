@@ -1,0 +1,14 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (log in at /user/login), from the standard profile.": ".ddev.site، أو مع `--runtime docker|podman|kubernetes|lando|docksal` على بيئة التشغيل تلك، على العنوان الذي يطبعه البناء، (سجّل الدخول من /user/login)، من الملف الشخصي القياسي standard.",
+  "\"` runs Bee (the command line tool of Backdrop CMS) in it,": "\"` يشغّل Bee (أداة سطر الأوامر في Backdrop CMS) فيه،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Backdrop CMS step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Backdrop CMS؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-backdrop-cms-project.sh": "`bash cmd-backdrop-cms-project.sh",
+  "`bash cmd-tools-add-users.sh": "`bash cmd-tools-add-users.sh",
+  "`bash cmd-tools-backdrop-cms-cli.sh": "`bash cmd-tools-backdrop-cms-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "backdrop` adds the same accounts: the list is named after the DDEV project type.": "backdrop` يضيف الحسابات نفسها: القائمة مسمّاة باسم نوع مشروع DDEV.",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "Backdrop CMS": "Backdrop CMS"
+}

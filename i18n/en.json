@@ -1,0 +1,13 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site, or with `--runtime docker|podman|kubernetes|lando|docksal` on that runtime, at the address the build prints, (log in at /user/login), from the standard profile.",
+  "\"` runs Bee (the command line tool of Backdrop CMS) in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the Backdrop CMS step pack; `--run` runs the suite.",
+  "`bash cmd-backdrop-cms-project.sh",
+  "`bash cmd-tools-add-users.sh",
+  "`bash cmd-tools-backdrop-cms-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "backdrop` adds the same accounts: the list is named after the DDEV project type.",
+  "in a container like every other project: on DDEV by default, at https://"
+]
