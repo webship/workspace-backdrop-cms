@@ -1,5 +1,9 @@
 # @webship.co/workspace-backdrop-cms
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-backdrop-cms) · [GitHub](https://github.com/webship/workspace-backdrop-cms) · [Issues](https://github.com/webship/workspace-backdrop-cms/issues) · [Releases](https://github.com/webship/workspace-backdrop-cms/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/backdrop-cms) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Backdrop CMS for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real Backdrop CMS site in a container, a Bee tool for the sites it built (Bee is the command line tool of Backdrop CMS), the default
 accounts, the [Backdrop CMS step pack](https://github.com/webship/backdrop-cms-steps) wired into the
@@ -12,15 +16,17 @@ the row menus the core draws (start, stop, launch, backup, clone, remove, tests)
 It is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-backdrop-cms   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-backdrop-cms   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate backdrop-cms                            # plugins.backdrop-cms in settings.yml
 bash core/scripts/plugins.sh --install backdrop-cms                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure backdrop-cms                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require backdrop-cms --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -79,6 +85,18 @@ A workspace that knows none of this (Webship Workspace 1.0.8 and older) ignores 
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Backdrop CMS (the build makes them with its own tools).
+
+| User | Role in Backdrop CMS | What they can do |
+| --- | --- | --- |
+| `administrator` | administrator | Everything |
+| `editor` | editor | Creates and edits content |
+| `member` | (authenticated) | Own account only |
+
+Roles as Backdrop CMS documents them: https://docs.backdropcms.org/documentation/users-roles-and-permissions
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -110,7 +128,6 @@ name is deleted first.
 
 Bee asks for the current release with a question that has an hourly limit for an address. When it
 is refused, the build fetches the package of the latest release instead and goes on.
-
 
 ### Runtimes
 
